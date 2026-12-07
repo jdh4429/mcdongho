@@ -261,6 +261,8 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .logos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#d9dde3;border:1px solid #d9dde3;border-radius:22px;overflow:hidden}
 .logos li{background:var(--bg2);height:clamp(84px,9vw,118px);display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;color:#3d3442;transition:background .4s,color .4s}
 .logos li:hover{background:#fff;color:var(--gold)}
+.logos li img{max-width:62%;max-height:46%;object-fit:contain;filter:grayscale(1) contrast(.9);opacity:.72;transition:filter .4s,opacity .4s}
+.logos li:hover img{filter:none;opacity:1}
 .logos .lat{font-family:"Cormorant Garamond",serif;font-style:normal;font-weight:600;font-size:clamp(19px,2.1vw,28px);letter-spacing:.22em;text-transform:uppercase;padding-left:.22em}
 .logos .ko{font-family:"Nanum Myeongjo",serif;font-weight:800;font-size:clamp(17px,1.9vw,24px);letter-spacing:.06em}
 .ch-label{margin:clamp(36px,5vw,56px) 0 14px;font-size:14px;letter-spacing:.12em;color:var(--rose);font-weight:600}
@@ -275,14 +277,14 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
     <span class="en">Clients</span>
     <h2>함께한 브랜드</h2>
     <ul class="logos">
-      <li><span class="lat">BMW</span></li><li><span class="lat">moev</span></li><li><span class="lat">Samsung</span></li><li><span class="lat">LG</span></li>
-      <li><span class="ko">CJ대한통운</span></li><li><span class="ko">이노바인코리아</span></li><li><span class="ko">와이잭</span></li><li><span class="ko">비피오</span></li>
-      <li><span class="ko">비움</span></li><li><span class="ko">마담주</span></li><li><span class="ko">하이비오</span></li><li><span class="ko">강고집</span></li>
-      <li><span class="ko">더브레드</span></li><li><span class="ko">한림바이오팜</span></li><li><span class="ko">연비수</span></li><li><span class="ko">마이티핸드</span></li>
+      <li data-logo="bmw"><span class="lat">BMW</span></li><li data-logo="moev"><span class="lat">moev</span></li><li data-logo="samsung"><span class="lat">Samsung</span></li><li data-logo="lg"><span class="lat">LG</span></li>
+      <li data-logo="cj"><span class="ko">CJ대한통운</span></li><li data-logo="innovine"><span class="ko">이노바인코리아</span></li><li data-logo="yjack"><span class="ko">와이잭</span></li><li data-logo="bpo"><span class="ko">비피오</span></li>
+      <li data-logo="bium"><span class="ko">비움</span></li><li data-logo="madamju"><span class="ko">마담주</span></li><li data-logo="hibio"><span class="ko">하이비오</span></li><li data-logo="ganggojip"><span class="ko">강고집</span></li>
+      <li data-logo="thebread"><span class="ko">더브레드</span></li><li data-logo="hallim"><span class="ko">한림바이오팜</span></li><li data-logo="yeonbisu"><span class="ko">연비수</span></li><li data-logo="mightyhand"><span class="ko">마이티핸드</span></li>
     </ul>
     <p class="ch-label">LIVE CHANNELS</p>
     <ul class="logos ch">
-      <li><span class="ko">네이버 쇼핑라이브</span></li><li><span class="ko">카카오 쇼핑라이브</span></li><li><span class="ko">우체국쇼핑</span></li><li><span class="ko">오아시스마켓</span></li><li><span class="lat">YouTube Live</span></li>
+      <li data-logo="naver"><span class="ko">네이버 쇼핑라이브</span></li><li data-logo="kakao"><span class="ko">카카오 쇼핑라이브</span></li><li data-logo="epost"><span class="ko">우체국쇼핑</span></li><li data-logo="oasis"><span class="ko">오아시스마켓</span></li><li data-logo="youtube"><span class="lat">YouTube Live</span></li>
     </ul>
   </div>
 </section>
@@ -402,6 +404,14 @@ f.addEventListener('submit',async ev=>{
 });
 
 }
+
+// 로고 파일(media/logos/키.svg 또는 .png)이 있으면 글자 대신 로고 이미지로 표시
+document.querySelectorAll('.logos li[data-logo]').forEach(li=>{
+  const k=li.dataset.logo, name=li.textContent.trim();
+  const tryLoad=(exts)=>{ if(!exts.length) return; const im=new Image(); im.alt=name;
+    im.onload=()=>{li.replaceChildren(im)}; im.onerror=()=>tryLoad(exts.slice(1)); im.src=`media/logos/${k}.${exts[0]}`; };
+  tryLoad(['svg','png']);
+});
 </script>
 </body>
 </html>
