@@ -66,7 +66,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
   <div class="wrap">
     <a class="logo" href="#top">MC 조동호</a>
     <div class="links">
-      <a href="#stage">무대</a><a href="#wedding">결혼식</a><a href="#showhost">쇼호스트</a><a href="#press">언론</a><a href="#contact">섭외</a><a href="#ask">문의하기</a>
+      <a href="#stage">행사</a><a href="#wedding">결혼식</a><a href="#showhost">쇼호스트</a><a href="#press">언론</a><a href="#contact">섭외</a><a href="#ask">문의하기</a>
     </div>
     <a class="btn main" href="https://open.kakao.com/o/sQyugMzi" target="_blank" rel="noopener">오픈채팅 상담</a>
   </div>
@@ -116,7 +116,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
       <p class="sub">그날의 이야기를 가장 따뜻하게,<br>모든 무대를 가장 단단하게.</p>
       <div class="cta">
         <a class="btn main" href="https://open.kakao.com/o/sQyugMzi" target="_blank" rel="noopener">카카오 오픈채팅 상담</a>
-        <a class="btn line" href="#stage">무대 영상 보기</a>
+        <a class="btn line" href="#stage">행사 영상 보기</a>
       </div>
     </div>
     <div class="cover">
@@ -149,20 +149,19 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .stage .head{display:flex;justify-content:space-between;align-items:end;gap:16px 60px;flex-wrap:wrap;margin-bottom:40px}
 .stage .head p{max-width:470px;margin:0;color:#cbbfc6;font-size:17px}
 .stage .en{color:var(--rose);font-size:26px;display:block;margin-bottom:8px}
-.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.tile{position:relative;margin:0;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--plum2)}
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tile{position:relative;margin:0;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:var(--plum2)}
 .tile video,.tile img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transition:transform .8s}
 .tile:hover video,.tile:hover img{transform:scale(1.05)}
-.tile figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(30,24,34,.82));font-size:15px;line-height:1.35}
-.tile figcaption b{display:block;font-family:"Nanum Myeongjo",serif;font-size:19px}
-.tile figcaption small{color:#d9c9cd;font-size:13px}
+.tile figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 20px;background:linear-gradient(transparent,rgba(30,24,34,.7));line-height:1.3}
+.tile figcaption b{display:block;font-family:"Nanum Myeongjo",serif;font-size:clamp(18px,1.8vw,23px);font-weight:800;letter-spacing:-.01em}
+.tile figcaption small{display:block;color:#e7d6cf;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:17px;letter-spacing:.04em;margin-top:2px}
 @media(max-width:820px){.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 </style>
 <section class="band stage" id="stage">
   <div class="wrap">
     <div class="head">
-      <div><span class="en">On every stage</span><h2>한 종류의 무대에<br>머물지 않습니다</h2></div>
-      <p>BMW·모에브 브랜드 행사와 지프룩 팬미팅부터 체육대회, 어린이날, 돌잔치, 호텔 강연, 그리고 결혼식까지. 모두 제가 마이크를 잡았던 실제 현장입니다.</p>
+      <div><span class="en">Events</span><h2>어떤 자리든,<br>그날의 주인공을 빛나게</h2></div>
     </div>
     <div class="mosaic" id="mosaic"></div>
   </div>
@@ -190,7 +189,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
       <span class="en k">The wedding</span>
       <h2>두 사람의 이야기를<br>한 권의 책처럼</h2>
       <p class="lead">500번이 넘는 예식에서 같은 대본을 두 번 쓴 적이 없습니다. 상담과 설문으로 두 분의 이야기를 듣고, 모든 순서에 그 이야기를 녹입니다.</p>
-      <blockquote>“한 사람이 태어나 살아갈 때,<br>한 마을이 필요하다.”</blockquote>
+      <blockquote>“두 사람이 걸어온 모든 계절이<br>오늘, 이 자리에 모였습니다.”</blockquote>
       <ol class="steps">
         <li><span class="en">i.</span><h3>상담</h3><p>원하는 분위기와 꼭 넣고 싶은 순서를 함께 정합니다.</p></li>
         <li><span class="en">ii.</span><h3>신랑 신부 설문</h3><p>처음 만난 날부터 가족 이야기까지, 대본의 재료를 받습니다.</p></li>
@@ -221,7 +220,6 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
       <h2>2,600번의 생방송이<br>만든 진행력</h2>
       <div class="big">2,600<small>회 라이브</small></div>
       <p>5년 동안 전속 쇼호스트로 럭셔리 뷰티부터 식품, 생활용품까지 대형 브랜드 방송을 맡았습니다. 대본 밖의 순간을 끌고 가는 순발력은 행사 무대에서도 그대로입니다. 스피치 강의도 하고 있습니다.</p>
-      <div class="chips"><span>네이버 쇼핑라이브</span><span>카카오</span><span>우체국쇼핑</span><span>오아시스</span><span>유튜브 라이브</span></div>
     </div>
     <div class="pic"><img src="media/f10.jpg" alt="그레이 수트 차림으로 미소 짓는 조동호"></div>
   </div>
@@ -230,11 +228,11 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 <style>
 .press{background:var(--bg);color:var(--ink)}
 .press .en{color:var(--rose);font-size:26px;display:block;margin-bottom:8px}
-.press-card{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);margin-top:clamp(26px,4vw,44px);background:#fff;border-radius:24px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 30px 60px -38px rgba(43,36,48,.4);transition:transform .4s ease,box-shadow .4s ease}
+.press-card{display:block;max-width:880px;margin-top:clamp(26px,4vw,44px);background:#fff;border-radius:24px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 30px 60px -38px rgba(43,36,48,.4);transition:transform .4s ease,box-shadow .4s ease}
 .press-card:hover{transform:translateY(-4px);box-shadow:0 36px 70px -36px rgba(43,36,48,.5)}
 .press-card .ph{aspect-ratio:4/3;background:var(--plum2)}
 .press-card .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
-.press-card .tx{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.press-card .tx{padding:clamp(28px,5vw,56px);display:flex;flex-direction:column;justify-content:center;gap:14px}
 .press-card .src{font-size:14px;letter-spacing:.04em;color:var(--rose);font-weight:600}
 .press-card h3{font-family:"Nanum Myeongjo",serif;font-weight:800;font-size:clamp(21px,2.4vw,30px);line-height:1.35;margin:0;letter-spacing:-.02em}
 .press-card ul{margin:0;padding:0;list-style:none;color:var(--soft);font-size:16px;display:grid;gap:6px}
@@ -247,15 +245,9 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
     <span class="en">In the press</span>
     <h2>언론에 소개된 진행</h2>
     <a class="press-card" href="https://www.influencertimes.co.kr/news/480514" target="_blank" rel="noopener">
-      <div class="ph"><img src="media/fanA.jpg" alt="배우 지프룩 팬미팅을 진행하는 MC 조동호" loading="lazy"></div>
       <div class="tx">
         <span class="src">네오크리에이터포스트 · 2026.11.01</span>
         <h3>프리티풀 쇼호스트 겸 MC 조동호, 배우 지프룩 한국 첫 프라이빗 팬미팅…언어 달라도 하나로 묶은 진행</h3>
-        <ul>
-          <li>배우 지프룩(Zee Pruk)의 한국 첫 프라이빗 VIP 팬미팅 진행</li>
-          <li>여러 나라에서 온 팬 약 100명을 한자리에 모은 진행</li>
-          <li>2,600회 라이브 방송에서 다진 현장 대처력</li>
-        </ul>
         <span class="go">기사 전문 보기 →</span>
       </div>
     </a>
@@ -263,16 +255,33 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 </section>
 
 <style>
-.brands{background:var(--bg2);padding-block:clamp(40px,6vw,72px)}
-.brands .wrap{display:flex;align-items:center;gap:20px 48px;flex-wrap:wrap}
-.brands h3{font-size:20px;margin-right:auto}
-.brands ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px 34px}
-.brands li{font-family:"Nanum Myeongjo",serif;font-weight:800;font-size:clamp(18px,2vw,24px);color:#4a414f}
+.brands{background:var(--bg2)}
+.brands .en{color:var(--rose);font-size:26px;display:block;margin-bottom:8px}
+.brands h2{margin-bottom:clamp(28px,4vw,44px)}
+.logos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#d9dde3;border:1px solid #d9dde3;border-radius:22px;overflow:hidden}
+.logos li{background:var(--bg2);height:clamp(84px,9vw,118px);display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;color:#3d3442;transition:background .4s,color .4s}
+.logos li:hover{background:#fff;color:var(--gold)}
+.logos .lat{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(19px,2.1vw,28px);letter-spacing:.22em;text-transform:uppercase;padding-left:.22em}
+.logos .ko{font-family:"Nanum Myeongjo",serif;font-weight:800;font-size:clamp(17px,1.9vw,24px);letter-spacing:.06em}
+.ch-label{margin:clamp(36px,5vw,56px) 0 14px;font-size:14px;letter-spacing:.12em;color:var(--rose);font-weight:600}
+.logos.ch{grid-template-columns:repeat(5,minmax(0,1fr))}
+.logos.ch li{height:clamp(70px,7vw,92px)}
+@media(max-width:820px){.logos{grid-template-columns:repeat(2,minmax(0,1fr))}.logos.ch{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section class="band brands">
+<section class="band brands" id="brands">
   <div class="wrap">
-    <h3>함께한 브랜드</h3>
-    <ul><li>BMW</li><li>모에브</li><li>삼성</li><li>LG</li><li>대한통운</li><li>비피오 유산균</li><li>비움 마스크</li><li>마담주</li></ul>
+    <span class="en">Clients</span>
+    <h2>함께한 브랜드</h2>
+    <ul class="logos">
+      <li><span class="lat">BMW</span></li><li><span class="lat">moev</span></li><li><span class="lat">Samsung</span></li><li><span class="lat">LG</span></li>
+      <li><span class="ko">CJ대한통운</span></li><li><span class="ko">이노바인코리아</span></li><li><span class="ko">와이잭</span></li><li><span class="ko">비피오</span></li>
+      <li><span class="ko">비움</span></li><li><span class="ko">마담주</span></li><li><span class="ko">하이비오</span></li><li><span class="ko">강고집</span></li>
+      <li><span class="ko">더브레드</span></li><li><span class="ko">한림바이오팜</span></li><li><span class="ko">연비수</span></li><li><span class="ko">마이티핸드</span></li>
+    </ul>
+    <p class="ch-label">LIVE CHANNELS</p>
+    <ul class="logos ch">
+      <li><span class="ko">네이버 쇼핑라이브</span></li><li><span class="ko">카카오 쇼핑라이브</span></li><li><span class="ko">우체국쇼핑</span></li><li><span class="ko">오아시스마켓</span></li><li><span class="lat">YouTube Live</span></li>
+    </ul>
   </div>
 </section>
 
@@ -359,19 +368,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 
 <script>
 {
-const ev=["BMW 브랜드 행사","모에브 브랜드 행사","결혼식 500회","체육대회","어린이날 행사","돌잔치","호텔 강연","모에브 × 지프룩 팬미팅","시무식","2,600회 라이브"];
+const ev=["브랜드 런칭","팬미팅","웨딩","기업 시무식","체육대회","어린이날 축제","돌잔치","강연","라이브 커머스 2,600회"];
 const row=ev.concat(ev).map(t=>`<span>${t}</span><i>✦</i>`).join('');
 document.getElementById('marq').innerHTML=row;
 
 const tiles=[
-  ["bmw2","v","BMW 브랜드 행사","신차 공간 진행","50% 25%"],
-  ["fanA","i","모에브 × 지프룩 팬미팅","프라이빗 밋 진행","50% 30%"],
-  ["moev1","i","모에브 브랜드 행사","야외 가든 이벤트","50% 35%"],
-  ["wstage","v","결혼식","웨딩 무대","50% 40%"],
-  ["bmwphoto","i","BMW 신차 발표","대형 스크린 무대","50% 50%"],
-  ["fanB","i","모에브 × 지프룩 팬미팅","팬들과 함께","50% 25%"],
-  ["sports","v","체육대회","실내 체육관","50% 40%"],
-  ["dol","v","돌잔치","가족 행사","60% 50%"]
+  ["bmw2","v","브랜드 런칭","BMW","50% 25%"],
+  ["fanA","i","팬미팅","ZEE PRUK × MOEV","50% 30%"],
+  ["wstage","v","웨딩","Wedding","50% 40%"],
+  ["moev1","i","가든 파티","MOEV","50% 35%"],
+  ["sports","v","기업 체육대회","Sports day","50% 40%"],
+  ["kids","v","어린이날 축제","Children's day","50% 45%"]
 ];
 document.getElementById('mosaic').innerHTML=tiles.map(([s,k,t,d,pos])=>`<figure class="tile">${k==='v'?`<video src="media/${s}.mp4" poster="media/${s}.jpg" muted loop playsinline preload="none" style="object-position:${pos}"></video>`:`<img src="media/${s}.jpg" alt="${t}" loading="lazy" style="object-position:${pos}">`}<figcaption><b>${t}</b><small>${d}</small></figcaption></figure>`).join('');
 
