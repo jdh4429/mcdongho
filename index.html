@@ -183,7 +183,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 <style>
 .wedding .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,90px);align-items:center}
 .wedding .pic{position:relative;aspect-ratio:3/4;border-radius:0 0 999px 999px;overflow:hidden}
-.wedding .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.wedding .pic img,.wedding .pic video{width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block}
 .wedding blockquote{margin:26px 0 30px;padding-left:22px;border-left:2px solid var(--rose);font-family:"Nanum Myeongjo",serif;font-size:clamp(22px,2.4vw,30px);font-weight:700;line-height:1.5}
 .wedding .lead{color:var(--soft);font-size:17px;margin:18px 0 0}
 .steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -197,7 +197,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 </style>
 <section class="band wedding" id="wedding">
   <div class="wrap">
-    <div class="pic"><img src="media/wedding_e.jpg?v=3" alt="결혼식 사회를 보며 환하게 웃는 MC 조동호"></div>
+    <div class="pic"><video src="media/wedding_v.mp4" poster="media/wedding_v.jpg" muted loop playsinline preload="none" aria-label="결혼식 사회를 보며 웃는 MC 조동호"></video></div>
     <div>
       <span class="en k">The wedding</span>
       <h2>두 사람의 이야기를<br>한 권의 책처럼</h2>
